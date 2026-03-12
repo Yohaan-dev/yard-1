@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "title": "2024 Mercedes GLE",
+        "price": "4,500,000",
+        "location": "Mombasa, Kenya",
+        "mileage": "10,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/GLE1.jpeg"
+    },
+    {
+        "id": 2,
+        "title": "2022 Toyota Filder WXB",
+        "price": "1,900,000",
+        "location": "Nairobi, Kenya",
+        "mileage": "20,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/Toyota1.jpeg"
+    },
+    {
+        "id": 3,
+        "title": "2022 Mercedes GLE",
+        "price": "10,500,000",
+        "location": "Nairobi, Kenya",
+        "mileage": "10,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/GLE2.jpeg"
+    },
+    {
+        "id": 4,
+        "title": "2022 Mercedes Gwagon",
+        "price": "30,500,000",
+        "location": "Mombasa, Kenya",
+        "mileage": "15,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/Gwagon2.jpeg"
+    },
+    {
+        "id": 5,
+        "title": "2022 Toyota Prado TX",
+        "price": "6,500,000",
+        "location": "Nairobi, Kenya",
+        "mileage": "15,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/PRADOTX.jpeg"
+    },
+    {
+        "id": 6,
+        "title": "2022 Toyota Fielder WXB",
+        "price": "2,000,000",
+        "location": "Mombasa, Kenya",
+        "mileage": "10,000km",
+        "transmission": "Automatic",
+        "fuelType": "Petrol",
+        "image": "/images/Toyota2.jpeg"
+    }
+]
