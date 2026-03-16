@@ -18,7 +18,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-zinc-400/95 text-white mt-4 mb-10 mx-4 px-4 py-3 rounded-md shadow-md">
+    <header className="fixed top-0 left-0 right-0 z-50 mt-4 mb-10 mx-4 px-4 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between">
         
         {/* Logo */}
