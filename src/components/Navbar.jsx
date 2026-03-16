@@ -19,46 +19,47 @@ const Navbar = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 mt-4 mb-10 mx-4 px-4 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between">
-        
-        {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 font-bold text-xl tracking-tight">
-          <span className="inline-flex items-center justify-center rounded-lg bg-blue-950 px-2 py-1">
-            <Car className="h-5 w-5 text-white" />
-          </span>
-          <span>ErickYard</span>
-        </Link>
+  <div className="max-w-5xl mx-auto flex items-center justify-between">
+    
+    {/* Logo */}
+    <Link to="/" className="flex items-center gap-2 font-bold text-xl tracking-tight">
+      <span className="inline-flex items-center justify-center rounded-lg bg-blue-950 px-2 py-1">
+        <Car className="h-5 w-5 text-white" />
+      </span>
+      <span>ErickYard</span>
+    </Link>
 
-        {/* Mobile Menu Toggle */}
-        <button
-          onClick={() => setOpen(prev => !prev)}
-          className="md:hidden"
-          aria-label="Toggle navigation menu"
-        >
-          {open ? <X size={25} /> : <Menu size={25} />}
-        </button>
+    {/* Mobile Menu Toggle */}
+    <button
+      onClick={() => setOpen(prev => !prev)}
+      className="md:hidden"
+      aria-label="Toggle navigation menu"
+    >
+      {open ? <X size={25} /> : <Menu size={25} />}
+    </button>
 
-        {/* Desktop Links */}
-        <nav className="hidden md:flex flex-row gap-6 items-center my-4">
-          {navLinks.map(link => (
-            <NavLink key={link.to} to={link.to} className={linkClass}>
-              {link.label}
-            </NavLink>
-          ))}
-        </nav>
+    {/* Desktop Links */}
+    <nav className="hidden md:flex gap-6 items-center">
+      {navLinks.map(link => (
+        <NavLink key={link.to} to={link.to} className={linkClass}>
+          {link.label}
+        </NavLink>
+      ))}
+    </nav>
+  </div>
 
-        {/* Mobile Links */}
-        {open && (
-          <nav className="flex flex-col gap-6 items-center my-4 md:hidden">
-            {navLinks.map(link => (
-              <NavLink key={link.to} to={link.to} className={linkClass}>
-                {link.label}
-              </NavLink>
-            ))}
-          </nav>
-        )}
-      </div>
-    </header>
+  {/* Mobile Links */}
+  {open && (
+    <nav className="flex flex-col gap-6 items-center my-4 md:hidden">
+      {navLinks.map(link => (
+        <NavLink key={link.to} to={link.to} className={linkClass}>
+          {link.label}
+        </NavLink>
+      ))}
+    </nav>
+  )}
+</header>
+
   );
 };
 
