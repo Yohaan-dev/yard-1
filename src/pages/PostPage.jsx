@@ -48,9 +48,9 @@ const PostPage = ({addDataSubmit}) => {
   }
 
   return (
-      <section className='bg-blue-100 py-8'>
+      <section className='bg-blue-100 py-8 pt-24 pb-10'>
       <div className='container py-8 max-w-2xl mx-auto'>
-        <h1 className='text-2xl font-serif'>Post a Listing</h1>
+        <h1 className='text-2xl font-extrabold text-center'>Post a Listing</h1>
         <div className='p-4 bg-slate-50 rounded-md my-4'>
           <form onSubmit={submitForm}>
             <h2 className='text-2xl font-bold my-4'>Listing Details.</h2>

@@ -65,7 +65,7 @@ const Plots = ({isHome = false}) => {
     <section className='bg-blue-100 py-8'>
               <div className='container mx-auto p-4'>
                   <div className='flex flex-row items-center justify-between mb-4'>
-                      <h2 className='text-2xl font-bold'>Featured Land & Plots</h2>
+                      <h2 className='text-2xl font-bold'>Featured Land & <br/> Plots</h2>
                         {isHome ? <div className='flex flex-row items-center space-x-1'>
                       <Link to='/lands' className='text-blue-500 hover:underline'>View All</Link>
                       <ArrowRight className='inline-block ml-1 text-blue-500 text-sm' />
