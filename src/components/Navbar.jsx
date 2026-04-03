@@ -7,7 +7,7 @@ const Navbar = () => {
 
   const linkClass = ({ isActive }) =>
     isActive
-      ? 'font-serif text-xl bg-gray-800 text-white tracking-tight rounded-md px-2 py-1 transition duration-300'
+      ? 'font-serif text-xl bg-blue-950 text-white tracking-tight rounded-md px-2 py-1 transition duration-300'
       : 'font-serif text-xl text-gray-800 tracking-tight transition duration-300';
 
   const navLinks = [
@@ -18,7 +18,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 mt-4 mb-10 mx-4 px-4 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="fixed top-0 left-0 right-0 z-50 mb-10 mx-4 px-4 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
   <div className="max-w-5xl mx-auto flex items-center justify-between">
     
     {/* Logo */}
