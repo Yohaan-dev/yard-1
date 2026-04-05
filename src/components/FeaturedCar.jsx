@@ -1,26 +1,59 @@
 import React from 'react';
 
-const FeaturedCar = ({ data }) => {
+const FeaturedCar = ({ listing }) => { 
+  const {
+    title,
+    price,
+    location,
+    image,
+    mileage,
+    transmission,
+    fuelType,
+    type,          
+  } = listing || {};
+
+  // Format price with commas
+  const formattedPrice = Number(price || 0).toLocaleString('en-US');
+
+  // Safety check: Only show if it's a vehicle
+  if (type !== 'vehicle') {
+    return null;               
+  }
+
   return (
-    <div
-      className="overflow-hidden rounded-md bg-white shadow-md 
-                 transition-transform duration-300 ease-in-out 
-                 hover:scale-105 hover:shadow-lg"
-    >
+    <div className="relative overflow-hidden rounded-md bg-white shadow-md hover:shadow-lg transition-all duration-300">
       <img
-        src={data.image}
-        className="w-full h-64 object-cover"
-        alt={data.title}
+        src={image || '/images/placeholder.jpg'}   // Add fallback image
+        className="w-full h-64 object-cover transition-transform duration-500 ease-in-out hover:scale-110"
+        alt={title || 'Car'}
       />
-      <div className="flex flex-row justify-between p-4">
-        <p className="text-md font-bold">{data.title}</p>
-        <p className="text-md font-bold text-blue-500">KES {data.price}</p>
+
+      {/* Type badge */}
+      <div className="absolute top-3 right-3 bg-blue-600 text-white text-xs px-3 py-1 rounded-full font-medium">
+        Featured Car
       </div>
-      <div className="flex flex-col space-y-2 p-4">
-        <p className="text-sm text-gray-600">{data.location}</p>
-        <p className="text-sm text-gray-600">Mileage: {data.mileage}</p>
-        <p className="text-sm text-gray-600">Transmission: {data.transmission}</p>
-        <p className="text-sm text-gray-600">Fuel Type: {data.fuelType}</p>
+
+      <div className="flex flex-row justify-between p-4">
+        <p className="text-lg font-bold text-gray-800">{title}</p>
+        <p className="text-lg font-bold text-blue-600">
+          KES {formattedPrice}
+        </p>
+      </div>
+
+      <div className="flex flex-col space-y-2 px-4 pb-4">
+        <p className="text-sm text-gray-600">{location}</p>
+        
+        {mileage && (
+          <p className="text-sm text-gray-600">Mileage: {mileage} km</p>
+        )}
+        
+        {transmission && (
+          <p className="text-sm text-gray-600">Transmission: {transmission}</p>
+        )}
+        
+        {fuelType && (
+          <p className="text-sm text-gray-600">Fuel Type: {fuelType}</p>
+        )}
       </div>
     </div>
   );

@@ -1,11 +1,31 @@
 import React from 'react'
+import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import {Link} from 'react-router-dom';
-import datas from '../datas.json';
 import FeaturedCar from './FeaturedCar'
+import Spinner from './Spinner';
+
 
 const FeaturedCars = ({isHome = false}) => {
-    const featuredCars = isHome ? datas.slice(0, 3) : datas;
+    const [listings, setListings] = useState([]);
+    const [loading, setLoading] = useState(true);
+
+    useEffect(() => { 
+        const fetchListings = async () => {
+            const apiUrl = isHome ? '/api/listings?_limit=3' : '/api/listings';
+            try {
+                const res = await fetch(apiUrl);
+                const data = await res.json();
+                setListings(data);
+            } catch (error) {
+                console.log('Error fetching listings', error);
+            } finally {
+                setLoading(false);
+            }
+    }
+    fetchListings();
+    }, [])
+    
   return (
       <section className='bg-blue-100 py-8'>
           <div className='container mx-auto p-4'>
@@ -16,11 +36,13 @@ const FeaturedCars = ({isHome = false}) => {
                       <ArrowRight className='inline-block ml-1 text-blue-500 text-sm' />
                   </div> : null}
               </div>
-              <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
-                  {featuredCars.map((data) => (
-                     <FeaturedCar key={data.id} data={data} /> 
-                  ))}
-              </div>
+                  {loading ? (<Spinner loading={loading} />) : (
+                      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+                      {listings.map((listing) => (
+                         <FeaturedCar key={listing.id} listing={listing} /> 
+                      ))}
+                      </div>
+                  )}
           </div>
     </section>
   )

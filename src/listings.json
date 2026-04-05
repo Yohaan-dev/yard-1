@@ -1,0 +1,130 @@
+{
+    "listings": [
+        {
+            "id": 1,
+            "type": "vehicle",
+            "title": "2024 Mercedes GLE",
+            "price": "4500000",
+            "location": "Mombasa, Kenya",
+            "mileage": "10000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/GLE1.jpeg"
+        },
+        {
+            "id": 2,
+            "type": "vehicle",
+            "title": "2022 Toyota Fielder WXB",
+            "price": "1900000",
+            "location": "Nairobi, Kenya",
+            "mileage": "20000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/Toyota1.jpeg"
+        },
+        {
+            "id": 3,
+            "type": "vehicle",
+            "title": "2022 Mercedes GLE",
+            "price": "5500000",
+            "location": "Nairobi, Kenya",
+            "mileage": "15000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/GLE2.jpeg"
+        },
+        {
+            "id": 4,
+            "type": "vehicle",
+            "title": "2022 Mercedes Gwagon",
+            "price": "10500000",
+            "location": "Mombasa, Kenya",
+            "mileage": "10000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/Gwagon2.jpeg"
+        },
+        {
+            "id": 5,
+            "type": "vehicle",
+            "title": "2022 Toyota Prado TX",
+            "price": "6500000",
+            "location": "Nairobi, Kenya",
+            "mileage": "20000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/PRADOTX.jpeg"
+        },
+        {
+            "id": 6,
+            "type": "vehicle",
+            "title": "2022 Toyota Fielder WXB",
+            "price": "2000000",
+            "location": "Mombasa, Kenya",
+            "mileage": "10000",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "image": "/images/Toyota2.jpeg"
+        },
+        {
+            "id": 7,
+            "type": "property",
+            "title": "Agricultural Land - Nanyuki",
+            "price": "3500000",
+            "location": "Nanyuki, Kenya",
+            "size": "5 acres",
+            "category": "Agricultural",
+            "image": "/images/Land1.jpeg"
+        },
+        {
+            "id": 8,
+            "type": "property",
+            "title": "Residential - Ruiru",
+            "price": "1900000",
+            "location": "Nairobi, Kenya",
+            "size": "0.5 acres",
+            "category": "Residential",
+            "image": "/images/Land2.jpeg"
+        },
+        {
+            "id": 9,
+            "type": "property",
+            "title": "Commercial - Kisumu",
+            "price": "6500000",
+            "location": "Kisumu, Kenya",
+            "size": "5 acres",
+            "category": "Commercial",
+            "image": "/images/Land3.jpeg"
+        },
+        {
+            "id": 10,
+            "type": "property",
+            "title": "Residential Plot - Nakuru",
+            "price": "6500000",
+            "location": "Nakuru, Kenya",
+            "size": "8 acres",
+            "category": "Residential",
+            "image": "/images/Land4.jpeg"
+        },
+        {
+            "id": 11,
+            "type": "property",
+            "title": "Commercial Plot - Westlands",
+            "price": "10500000",
+            "location": "Nairobi, Kenya",
+            "size": "7 acres",
+            "category": "Agricultural",
+            "image": "/images/Land5.jpeg"
+        },
+        {
+            "id": 12,
+            "type": "property",
+            "title": "Agricultural Land - Nanyuki",
+            "price": "3500000",
+            "location": "Nanyuki, Kenya",
+            "size": "5 acres",
+            "category": "Agricultural",
+            "image": "/images/Land6.jpeg"
+        }
+    ]
+}

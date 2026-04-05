@@ -23,7 +23,9 @@ const MainLayout = () => {
                 pauseOnFocusLoss
                 draggable
                 pauseOnHover
-                theme="dark"/>
+                theme="dark"
+                className="!mr-6 !ml-6 !bottom-6"     
+            />
         </>
   )
 }

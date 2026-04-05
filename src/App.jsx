@@ -28,7 +28,7 @@ const App = () => {
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path='/' element={<MainLayout/>}>
-      <Route index element={<HomePage/>} />
+      <Route index element={<HomePage />} />
       <Route path='/cars' element={<CarsPage />} />
       <Route path='/lands' element={<LandsPage />} />
       <Route path='/post' element={<PostPage addDataSubmit={addListing} />} />
