@@ -1,4 +1,5 @@
 import React from 'react';
+import { NavLink, Link } from 'react-router-dom';
 
 const FeaturedPlot = ({ listing }) => {
   const {
@@ -43,6 +44,13 @@ const FeaturedPlot = ({ listing }) => {
         <p>{location}</p>
         {size && <p>Size: {size}</p>}
         {category && <p>Category: {category}</p>}
+      </div>
+
+      <div className='flex flex-col items-start px-4 pb-4'>
+        <Link
+          to={`/listingland/${listing.id}`}
+        className='h-[36px] bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-md text-left text-sm my-4'
+        >Read More </Link>
       </div>
     </div>
   );

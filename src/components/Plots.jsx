@@ -10,9 +10,10 @@ const Plots = ({ isHome = false }) => {
     const [listings, setListings] = useState([]);
     const [loading, setLoading] = useState(true);
 
+    
     useEffect(() => {
         const fetchListings = async () => {
-            const apiUrl = isHome ? '/api/listings?_limit=3' : '/api/listings';
+            const apiUrl = isHome ? '/api/listings' : '/api/listings';
             try {
                 const res = await fetch(apiUrl);
                 const data = await res.json();

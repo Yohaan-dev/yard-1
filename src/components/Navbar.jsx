@@ -26,7 +26,7 @@ const Navbar = () => {
       <span className="inline-flex items-center justify-center rounded-lg bg-blue-950 px-2 py-1">
         <Car className="h-5 w-5 text-white" />
       </span>
-      <span>ErickYard</span>
+      <span>TireYard & Lands Properties.</span>
     </Link>
 
     {/* Mobile Menu Toggle */}

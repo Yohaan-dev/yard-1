@@ -1,4 +1,6 @@
 import React from 'react';
+import { NavLink, Link } from 'react-router-dom';
+
 
 const FeaturedCar = ({ listing }) => { 
   const {
@@ -54,6 +56,13 @@ const FeaturedCar = ({ listing }) => {
         {fuelType && (
           <p className="text-sm text-gray-600">Fuel Type: {fuelType}</p>
         )}
+      </div>
+
+      <div className='flex flex-col items-start px-4 pb-4'>
+              <Link
+                to={`/listingcar/${listing.id}`}
+              className='h-[36px] bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-md text-left text-sm my-4'
+              >Read More </Link>
       </div>
     </div>
   );

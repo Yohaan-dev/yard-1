@@ -15,7 +15,7 @@ const Footer = () => {
               <span className="px-2 py-1 rounded-md bg-blue-600">
                 <Car className="h-5 w-5 text-white" />
               </span>
-              <span>ErickYard</span>
+              <span>TireYard & Lands Properties.</span>
             </div>
             <p className="text-gray-500">
               Your trusted marketplace for cars and land <br /> in Kenya. Buy and sell with confidence.
@@ -33,7 +33,7 @@ const Footer = () => {
           {/* Contact */}
           <div className="flex flex-col space-y-2">
             <h3 className="font-bold text-lg">Contact</h3>
-            <Link to="/" className="text-gray-500 hover:text-gray-700">info@erickyard.co.ke</Link>
+            <Link to="/" className="text-gray-500 hover:text-gray-700">info@TireYard&Lands Properties.co.ke</Link>
             <p className="text-gray-500 hover:text-gray-700">+254743955900</p>
             <p className="text-gray-500 hover:text-gray-700">Nairobi, Kenya</p>
           </div>

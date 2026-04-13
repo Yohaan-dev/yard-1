@@ -11,19 +11,21 @@ import CarsPage from './pages/CarsPage'
 import LandsPage from './pages/LandsPage'
 import PostPage from './pages/PostPage'
 import NotFoundPage from './pages/NotFoundPage'
+import ListinglandPage, { listingLoader } from './pages/ListinglandPage'
+import ListingcarPage, { carsLoader } from './pages/ListingcarPage'
 
 
 const App = () => {
   const addListing = async (formData) => {
-    const res = await fetch('http://localhost:3000/listings', {
+    const res = await fetch('/api/listings', {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json'
+        'Content-Type': 'application/json',
       },
-      body: JSON.stringify(formData)
+      body: JSON.stringify(formData),
     });
     return;
-}
+  };
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -31,6 +33,8 @@ const router = createBrowserRouter(
       <Route index element={<HomePage />} />
       <Route path='/cars' element={<CarsPage />} />
       <Route path='/lands' element={<LandsPage />} />
+      <Route path='/listingland/:id' element={<ListinglandPage />} loader={listingLoader} />
+      <Route path='/listingcar/:id' element={<ListingcarPage />} loader={carsLoader} />
       <Route path='/post' element={<PostPage addDataSubmit={addListing} />} />
       <Route path='*' element={<NotFoundPage />} />
     </Route>

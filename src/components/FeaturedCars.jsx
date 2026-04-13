@@ -12,7 +12,7 @@ const FeaturedCars = ({isHome = false}) => {
 
     useEffect(() => { 
         const fetchListings = async () => {
-            const apiUrl = isHome ? '/api/listings?_limit=3' : '/api/listings';
+            const apiUrl = isHome ? '/api/listings' : '/api/listings';
             try {
                 const res = await fetch(apiUrl);
                 const data = await res.json();
