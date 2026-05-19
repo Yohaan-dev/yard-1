@@ -1,6 +1,5 @@
 {
   "name": "erickyard",
-  "homepage": "https://Yohaan-dev.github.io/yard-1/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,8 +8,6 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
     "server": "json-server --watch src/listings.json --port 8000"
   },
   "dependencies": {

@@ -12,13 +12,13 @@ const ListinglandPage = () => {
       <div className='container m-auto px-6 py-6'>
         <Link
                 to='/lands'
-              className='text-blue-600 hover:text-blue-500 flex items-center'
+              className='text-blue-600 hover:text-blue-500 flex items-center mt-8'
         >
           <FaArrowLeft className='mr-2' /> Back to Plots
         </Link>
 
         <div className='block my-4'>
-                  <img src={Listings.image} alt="" className='rounded-md w-full h-screen object-cover shadow-lg aspect-video' />
+                  <img src={Listings.image} alt="" className='rounded-md w-full aspect-video object-cover shadow-lg' />
         </div>
                 
                 <div className='flex flex-col space-y-3'>

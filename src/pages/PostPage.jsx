@@ -58,7 +58,7 @@ const PostPage = ({ addDataSubmit }) => {
   };
 
   return (
-    <section className='bg-blue-100 py-8 pt-24 pb-10'>
+    <section className='bg-blue-100 py-8 pt-24 pb-10 px-2'>
       <div className='container py-8 max-w-2xl mx-auto'>
         <h1 className='text-2xl font-extrabold text-center mb-8'>Post a Listing</h1>
 
@@ -67,13 +67,13 @@ const PostPage = ({ addDataSubmit }) => {
             <h2 className='text-2xl font-bold mb-6 text-center'>Listing Details</h2>
 
             {/* Category Selection */}
-            <div className='mb-8'>
+            <div className='mb-8 w-full'>
               <label htmlFor='category' className='text-sm font-medium block mb-2'>
                 Choose Category
               </label>
               <select
                 id='category'
-                className='w-full border border-gray-300 rounded-xl p-4 text-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent'
+                className='w-full max-w-full min-w-0 border border-gray-300 rounded-xl p-4 text-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent'
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
                 required
@@ -86,11 +86,11 @@ const PostPage = ({ addDataSubmit }) => {
 
             {/* Common Fields - Always Visible */}
             <div className='space-y-6 mb-8'>
-              <div>
+              <div className="w-full">
                 <label className='text-sm font-medium block mb-1'>Title</label>
                 <input
                   type="text"
-                  className='w-full border border-gray-300 rounded-xl p-4'
+                  className='w-full max-w-full min-w-0 border border-gray-300 rounded-xl p-4'
                   placeholder='e.g., 2022 Toyota Camry or ½ Acre Plot in Nakuru'
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
@@ -98,7 +98,7 @@ const PostPage = ({ addDataSubmit }) => {
                 />
               </div>
 
-              <div className='grid grid-cols-2 gap-4'>
+              <div className='grid grid-cols-1 sm:grid-cols-2 gap-4'>
                 <div>
                   <label className='text-sm font-medium block mb-1'>Price (KES)</label>
                   <input
@@ -274,7 +274,7 @@ const PostPage = ({ addDataSubmit }) => {
                 ></textarea>
               </div>
 
-              <div className='grid grid-cols-2 gap-4'>
+              <div className='grid grid-cols-1 sm:grid-cols-2 gap-4'>
                 <div>
                   <label className='text-sm font-medium block mb-1'>Your Name</label>
                   <input type="text" className='w-full border border-gray-300 rounded-xl p-4' value={firstName} onChange={(e) => setFirstName(e.target.value)} required />

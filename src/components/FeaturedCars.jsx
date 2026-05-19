@@ -28,9 +28,9 @@ const FeaturedCars = ({isHome = false}) => {
     
   return (
       <section className='bg-blue-100 py-8'>
-          <div className='container mx-auto p-4'>
-              <div className="flex flex-row items-center justify-between mb-4">
-                  <h2 className='text-2xl font-bold'>Featured Cars</h2>
+          <div className='max-w-5xl mx-auto px-4'>
+              <div className="flex flex-col sm:flex-row items-center justify-between mb-4 py-8 sm:py-0">
+                  <h2 className='text-center text-2xl font-bold pb-6 sm:pb-0'>Featured Cars</h2>
                   {isHome ? <div className='flex flex-row items-center space-x-2 justify-end'>
                       <Link to='/cars' className='text-blue-500 hover:underline'>View All</Link>
                       <ArrowRight className='inline-block ml-1 text-blue-500 text-sm' />

@@ -8,16 +8,16 @@ const ListingcarPage = () => {
   
   return (
     <section className='bg-blue-100 py-20'>
-          <div className='container m-auto px-6 py-6'>
+          <div className='m-auto px-6 py-6'>
             <Link
                     to='/cars'
-                  className='text-blue-600 hover:text-blue-500 flex items-center'
+                  className='text-blue-600 hover:text-blue-500 flex items-center mt-8' 
             >
               <FaArrowLeft className='mr-2' /> Back to Cars
         </Link>
         
         <div className='block my-4'>
-          <img src={Listings.image} alt="" className='rounded-md md:w-full md:h-screen md:object-cover md:shadow-lg' />
+          <img src={Listings.image} alt="" className='rounded-md w-full aspect-video object-cover shadow-lg' />
         </div>
         
         <div className='flex flex-col space-y-3'>

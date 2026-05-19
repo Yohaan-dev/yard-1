@@ -18,7 +18,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 mb-10 mx-4 px-4 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="fixed top-0 left-0 right-0 z-50 mb-10 py-3 rounded-md shadow-md bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
   <div className="max-w-5xl mx-auto flex items-center justify-between">
     
     {/* Logo */}
@@ -26,7 +26,7 @@ const Navbar = () => {
       <span className="inline-flex items-center justify-center rounded-lg bg-blue-950 px-2 py-1">
         <Car className="h-5 w-5 text-white" />
       </span>
-      <span>TireYard & Lands Properties.</span>
+      <span className="text-md">TireYard & Lands Properties.</span>
     </Link>
 
     {/* Mobile Menu Toggle */}
@@ -49,15 +49,18 @@ const Navbar = () => {
   </div>
 
   {/* Mobile Links */}
-  {open && (
-    <nav className="flex flex-col gap-6 items-center my-4 md:hidden">
-      {navLinks.map(link => (
-        <NavLink key={link.to} to={link.to} className={linkClass}>
-          {link.label}
-        </NavLink>
-      ))}
-    </nav>
-  )}
+  <nav className={`flex flex-col gap-6 items-center my-4 md:hidden transition-all duration-300 overflow-hidden ${open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
+  {navLinks.map(link => (
+    <NavLink
+      key={link.to}
+      to={link.to}
+      className={linkClass}
+      onClick={() => setOpen(false)}
+    >
+      {link.label}
+    </NavLink>
+  ))}
+</nav>
 </header>
 
   );

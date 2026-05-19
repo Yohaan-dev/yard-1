@@ -35,7 +35,7 @@ const FeaturedCar = ({ listing }) => {
         Featured Car
       </div>
 
-      <div className="flex flex-row justify-between p-4">
+      <div className="flex flex-col sm:flex-row justify-between gap-4 p-4">
         <p className="text-lg font-bold text-gray-800">{title}</p>
         <p className="text-lg font-bold text-blue-600">
           KES {formattedPrice}

@@ -17,7 +17,7 @@ const Footer = () => {
               </span>
               <span>TireYard & Lands Properties.</span>
             </div>
-            <p className="text-gray-500">
+            <p className="text-gray-500 text-balance">
               Your trusted marketplace for cars and land <br /> in Kenya. Buy and sell with confidence.
             </p>
           </div>

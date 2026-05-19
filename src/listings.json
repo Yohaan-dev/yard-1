@@ -330,6 +330,26 @@
       "firstName": "Ruth",
       "phone": "0743955900",
       "id": "kLMuxaWTtDk"
+    },
+    {
+      "category": "Land / Plot",
+      "title": "1/2 acres",
+      "price": "2,000,000",
+      "location": "Nairobi",
+      "image": "http://localhost:3000/images/GLE2.jpeg",
+      "make": "",
+      "model": "",
+      "year": "",
+      "mileage": "",
+      "fuel": "",
+      "transmission": "",
+      "description": "",
+      "firstName": "Yohana Kipruto",
+      "phone": "+254743955900",
+      "size": "0.5 acres",
+      "landType": "Residential",
+      "features": "water available",
+      "id": "-48ymIWNiJA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

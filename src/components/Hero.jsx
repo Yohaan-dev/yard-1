@@ -5,7 +5,7 @@ const Hero = () => {
     <section className="bg-blue-100 pt-32 pb-10">
       <div className="container mx-auto p-4">
         <div className="flex flex-col gap-3">
-          <h1 className="font-bold text-5xl text-center">
+          <h1 className="font-bold text-2xl md:text-5xl text-center">
             Find Your Perfect <span className="text-blue-600">Car</span> or{' '}
             <span className="text-blue-600">Land</span>
           </h1>
